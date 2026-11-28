@@ -1,19 +1,13 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-11-28 22:06",
-      "description": "掃描40個來源，成功18個、失敗22個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-11-29 07:06",
+      "description": "掃描40個來源，成功16個、失敗24個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {
-          "name": "01. Nvidia／Jensen Huang 公司治理與AI估值風險（4個來源）⚠️ 與今天07:06的報告重複",
-          "value": "• [Geoeconomic Monitor: The Nvidia Aftershock](https://research.gavekal.com/teaser/geoeconomic-monitor-the-nvidia-aftershock/) — Gavekal Research (2026-11-27)\n• [The Individual Exception](https://stratechery.com/2026/the-individual-exception/) — Stratechery (2026-11-24)\n• [A Memo From Howard Marks: A Layman Thinks About AI](https://www.brookfield.com/sites/default/files/documents/A%20Memo%20From%20Howard%20Marks_A%20Layman%20Thinks%20About%20AI.pdf) — Oaktree Capital / Howard Marks (2026-11-11)\n• [The Cost of Human Frailty: Nvidia's Jensen Huang Test!](https://aswathdamodaran.blogspot.com/2026/11/the-cost-of-human-frailty-nvidias.html) — Aswath Damodaran (2026-11-19)",
-          "inline": false
-        }
+        {"name": "01. Nvidia與AI晶片版圖的風險與挑戰（4個來源）", "value": "• [Geoeconomic Monitor: The Nvidia Aftershock](https://research.gavekal.com/teaser/geoeconomic-monitor-the-nvidia-aftershock/) — Gavekal Research (2026-11-27)\n• [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](https://newsletter.semianalysis.com/p/trainium3-inferencex) — SemiAnalysis (2026-11-27)\n• [The Individual Exception](https://stratechery.com/2026/the-individual-exception/) — Stratechery (2026-11-24)\n• [The Cost of Human Frailty: Nvidia's Jensen Huang Test!](https://aswathdamodaran.blogspot.com/2026/11/the-cost-of-human-frailty-nvidias.html) — Aswath Damodaran (2026-11-19)", "inline": false}
       ],
-      "footer": {
-        "text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-11-28_22-06.html"
-      }
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-11-29_07-06.html"}
     }
   ]
 }
