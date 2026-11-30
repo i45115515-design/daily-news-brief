@@ -1,13 +1,14 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-11-30 07:14",
-      "description": "掃描40個來源，成功17個、失敗23個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-11-30 22:08",
+      "description": "掃描40個來源，成功25個、失敗15個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. Nvidia在AI晶片版圖中的地位受到多方審視（3個來源）", "value": "• [Geoeconomic Monitor: The Nvidia Aftershock](https://research.gavekal.com/teaser/geoeconomic-monitor-the-nvidia-aftershock/) — Gavekal Research (2026-11-27)\n• [The Cost of Human Frailty: Nvidia's Jensen Huang Test!](https://aswathdamodaran.blogspot.com/2026/11/the-cost-of-human-frailty-nvidias.html) — Aswath Damodaran (2026-11-19)\n• [AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive](https://newsletter.semianalysis.com/p/trainium3-inferencex) — SemiAnalysis (約2026-11-27)", "inline": false}
+        {"name": "01. AI投資熱潮與財富效應持續引發機構圈審視疑慮（4個來源）⚠️與07:14報告部分重疊", "value": "• [A Layman Thinks About AI](https://www.advisorperspectives.com/commentaries/2026/11/13/layman-thinks-ai) — Oaktree Capital/Howard Marks (約2026-11-11~13)\n• [Europe And AI? What AI?](https://research.gavekal.com/teaser/europe-and-ai-what-ai/) — Gavekal Research (2026-11-30)\n• [The Cost of Human Frailty: Nvidia's Jensen Huang Test!](https://aswathdamodaran.blogspot.com/2026/11/the-cost-of-human-frailty-nvidias.html) — Aswath Damodaran (2026-11-19，與07:14報告同一篇)\n• [Why AI Is Sucking Up the World's Wealth](https://www.youtube.com/watch?v=xZPPWP0ZKCI) — Bloomberg Originals (約2026-10-09)", "inline": false},
+        {"name": "02. AI代理人／自主系統開始實際接手商業與工作任務（3個來源）", "value": "• [We Built An AI Coworker At YC That You Can Use For Free](https://www.youtube.com/watch?v=2e0fJekCBxk) — Y Combinator (約2026-11-28)\n• [Agentic Commerce and Cart Construction](https://stratechery.com/2026/agentic-commerce-and-cart-construction/) — Stratechery (2026-11-30)\n• [Investing in Embo](https://a16z.com/announcement/investing-in-embo/) — a16z (2026-11-23)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-11-30_07-14.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-11-30_22-08.html"}
     }
   ]
 }
