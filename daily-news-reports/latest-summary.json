@@ -1,14 +1,15 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-02 22:06",
-      "description": "掃描40個來源，成功17個、失敗23個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-03 07:06",
+      "description": "掃描40個來源，成功20個、失敗20個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. AI資安風險與投資熱潮雙重審視（4個來源）⚠️ 與今天07:06的報告重複", "value": "• [AWS re:Invent, Structural Security, Containing Agents](https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/) — Stratechery (2026-12-02)\n• [Cybersecurity Monday: The COVID Moment Is Here](https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment) — SemiAnalysis (2026-11-30)\n• [Our Partnership with Nuvacore](https://www.coatue.com/blog/perspective/our-partnership-with-nuvacore) — Coatue (2026-11-30)\n• [The Cost of Human Frailty: Nvidia's Jensen Huang Test!](https://aswathdamodaran.blogspot.com/2026/11/the-cost-of-human-frailty-nvidias.html) — Aswath Damodaran (2026-11-19)", "inline": false},
-        {"name": "02. 創業擴張與新創經營建議同步出現（2個來源）", "value": "• [Making Startups Powerful](https://paulgraham.com/powerful.html) — Paul Graham (未標示確切日期)\n• [How to Scale, Dubai Style](https://ff.co/how-to-scale-dubai-style/) — Founders Fund (未標示確切日期)", "inline": false}
+        {"name": "01. AI資安風險與算力/投資熱潮雙重審視（5個來源）", "value": "• [AWS re:Invent, Structural Security, Containing Agents](https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/) — Stratechery (2026-12-02)\n• [Cybersecurity Monday: The COVID Moment Is Here](https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment) — SemiAnalysis (2026-11-30)\n• [Our Partnership with Nuvacore](https://www.coatue.com/blog/perspective/our-partnership-with-nuvacore) — Coatue (2026-11-30)\n• [The Cost of Human Frailty: Nvidia's Jensen Huang Test!](https://aswathdamodaran.blogspot.com/2026/11/the-cost-of-human-frailty-nvidias.html) — Aswath Damodaran (2026-11-19)\n• [So What's Next With…](https://interconnected.blog/so-whats-next-with/) — Kevin Xu (2026-11-13)", "inline": false},
+        {"name": "02. 創業擴張與新創經營建議同步出現（2個來源）", "value": "• [Making Startups Powerful](https://paulgraham.com/powerful.html) — Paul Graham (2026-09)\n• [How to Scale, Dubai Style](https://ff.co/how-to-scale-dubai-style/) — Founders Fund (2026-12-02)", "inline": false},
+        {"name": "03. AI正在重塑企業組織與IT運作方式（2個來源）", "value": "• [Upside Down Hiring](https://a16z.com/upside-down-hiring/) — a16z (2026-12-02)\n• [Access Granted: How Serval Is Transforming IT for the AI Age](https://sequoiacap.com/article/access-granted) — Sequoia Capital (2026-10-06)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-02_22-06.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-03_07-06.html"}
     }
   ]
 }
