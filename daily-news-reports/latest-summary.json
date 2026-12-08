@@ -1,13 +1,14 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-08 07:05",
-      "description": "掃描40個來源，成功17個、失敗23個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-08 22:05",
+      "description": "掃描40個來源，成功16個、失敗24個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. AI浪潮持續滲透各產業（5個來源）", "value": "• [Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization](https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/) — Stratechery (2026-12-07)\n• [No Red Flags: Jensen Is Back, But Things Have Changed](https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things) — SemiAnalysis (2026-12-04)\n• [Teaching in the AI Age: My Spring 2027 Classes!](https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html) — Aswath Damodaran (2026-12-04)\n• [Infinite Hands: Healthcare's Robotics Moment](https://a16z.com/infinite-hands-healthcares-robotics-moment/) — a16z (2026-12-03)\n• [Access Granted: How Serval Is Transforming IT for the AI Age](https://sequoiacap.com/article/access-granted) — Sequoia Capital (未知)", "inline": false}
+        {"name": "01. AI浪潮持續滲透各產業：AI晶片供應鏈、教育、企業IT（5個來源）⚠️ 與今天 07:05 的報告重複", "value": "• [Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd](https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/) — Stratechery (2026-12-08)\n• [No Red Flags: Jensen Is Back, But Things Have Changed](https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things) — SemiAnalysis (2026-12-04)\n• [Teaching in the AI Age: My Spring 2027 Classes!](https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html) — Aswath Damodaran (2026-12-04)\n• [Why ChatGPT and Claude Still Don't Write Like Humans](https://a16z.com/podcast/why-chatgpt-and-claude-still-dont-write-like-humans/) — a16z (未知)\n• [Access Granted: How Serval Is Transforming IT for the AI Age](https://sequoiacap.com/article/access-granted) — Sequoia Capital (未知)", "inline": false},
+        {"name": "02. 中國觀察：科技、產業與社會現狀（2個來源）", "value": "• [2025 letter](https://danwang.co/2025-letter/) — Dan Wang (2026-01-01)\n• [China Notes](https://kk.org/thetechnium/china-notes/) — Kevin Kelly (2026-12-07)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-08_07-05.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-08_22-05.html"}
     }
   ]
 }
