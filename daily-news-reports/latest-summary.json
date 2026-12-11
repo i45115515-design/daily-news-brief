@@ -1,14 +1,14 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-11 07:05",
+      "title": "每日資訊彙整 2026-12-11 22:05",
       "description": "掃描40個來源，成功14個、失敗26個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. 中國觀察：政治、社會與對外論述持續受到關注（2個來源）", "value": "• [China Notes](https://kk.org/thetechnium/china-notes/) — Kevin Kelly (The Technium) (2026-12-07)\n• [2025 letter](https://danwang.co/2025-letter/) — Dan Wang (2026-01-01)", "inline": false},
-        {"name": "02. AI浪潮持續滲透企業IT與教育（2個來源）", "value": "• [Access Granted: How Serval Is Transforming IT for the AI Age](https://sequoiacap.com/article/access-granted) — Sequoia Capital官網 (2026-10-06)\n• [Teaching in the AI Age: My Spring 2027 Classes!](https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html) — Aswath Damodaran (2026-12-04)", "inline": false}
+        {"name": "01. AI持續滲透各產業：電商、企業IT與教育（3個來源）⚠️與今天07:05報告重複", "value": "• [Agentic Commerce and Cart Construction](https://stratechery.com/2026/agentic-commerce-and-cart-construction/) — Stratechery (2026-11-30)\n• [Access Granted: How Serval Is Transforming IT for the AI Age](https://www.sequoiacap.com/article/access-granted) — Sequoia Capital官網 (約2026-10-06)\n• [Teaching in the AI Age: My Spring 2027 Classes!](https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html) — Aswath Damodaran (2026-12-04)", "inline": false},
+        {"name": "02. 中國觀察：政治、社會與對外論述持續受到關注（2個來源）⚠️與今天07:05報告重複", "value": "• [China Notes](https://kk.org/thetechnium/china-notes/) — Kevin Kelly (The Technium) (2026-12-07)\n• [2025 letter](https://danwang.co/2025-letter/) — Dan Wang (2026-01-01，網站尚未發布新文章)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-11_07-05.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-11_22-05.html"}
     }
   ]
 }
