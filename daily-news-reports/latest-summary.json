@@ -1,15 +1,15 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-12 07:05",
-      "description": "掃描40個來源，成功20個、失敗20個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-12 22:05",
+      "description": "掃描40個來源，成功16個、失敗24個。本次16個成功來源中有14個與今天07:05報告內容相同（網站未發新文章）。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. AI持續滲透各領域（4個來源）", "value": "• [Sharp Tech on Video: Apple's AI Conundrum...](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/) — Stratechery (2026-12-11)\n• [A Layman Thinks About AI](https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai) — Oaktree/Howard Marks (2026-11-11)\n• [Teaching in the AI Age](https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html) — Aswath Damodaran (2026-12-04)\n• [Access Granted: Serval](https://sequoiacap.com/article/access-granted) — Sequoia Capital (2026-10-06)", "inline": false},
-        {"name": "02. 地緣政治與全球貿易格局重組、中國議題（4個來源）", "value": "• [Geoeconomic Monitor: Cutting Deals](https://research.gavekal.com/teaser/geoeconomic-monitor-cutting-deals/) — Gavekal Research (2026-12-11)\n• [The World Is Flatter Than Ever](https://interconnected.blog/the-world-is-flatter-than-ever/) — Kevin Xu (2026-12-09)\n• [China Notes](https://kk.org/thetechnium/china-notes/) — Kevin Kelly (2026-12-07)\n• [Modern Mercantilism](https://www.bridgewater.com/research-and-insights/modern-mercantilism) — Bridgewater (2026-10-14)", "inline": false},
-        {"name": "03. 半導體先進製程競賽與晶片出口管制（2個來源）", "value": "• [Sharp Tech on Video（Chip Controls段落）](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/) — Stratechery (2026-12-11)\n• [VLSI 2026 Roundup](https://newsletter.semianalysis.com/p/vlsi2026) — SemiAnalysis (2026-12-10)", "inline": false}
+        {"name": "01. AI滲透企業基礎設施、科學研究、教育與投資評論（5個來源）⚠️與今天07:05報告重複", "value": "• [A Layman Thinks About AI](https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai) — Oaktree Capital (2026-11-11)\n• [Sharp Tech on Video: Apple's AI Conundrum...](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/) — Stratechery (2026-12-11)\n• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (約2026-12-10)\n• [Teaching in the AI Age](https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html) — Aswath Damodaran (2026-12-04)\n• [Partnering with Tacit Labs](https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier) — Sequoia Capital官網 (約2026-12-10)", "inline": false},
+        {"name": "02. 地緣政治與全球貿易格局重組、中國議題（3個來源）⚠️與今天07:05報告重複（證據相同）", "value": "• [Geoeconomic Monitor: Cutting Deals](https://research.gavekal.com/teaser/geoeconomic-monitor-cutting-deals/) — Gavekal Research (2026-12-11)\n• [The World Is Flatter Than Ever](https://interconnected.blog/the-world-is-flatter-than-ever/) — Kevin Xu (2026-12-09)\n• [China Notes](https://kk.org/thetechnium/china-notes/) — Kevin Kelly (2026-12-07)", "inline": false},
+        {"name": "03. 半導體/晶片管制與AI基礎設施建置瓶頸（2個來源）⚠️與今天07:05報告重複", "value": "• [Sharp Tech on Video（Chip Controls and China Concerns）](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/) — Stratechery (2026-12-11)\n• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (約2026-12-10)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-12_07-05.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-12_22-05.html"}
     }
   ]
 }
