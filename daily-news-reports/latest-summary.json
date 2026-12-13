@@ -1,15 +1,14 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-13 22:05",
-      "description": "掃描40個來源，成功17個、失敗23個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-14 07:05",
+      "description": "掃描40個來源，成功15個、失敗25個。以下是經核對文章內容後確認被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. 中國議題、地緣政治與全球貿易格局重組（4個來源）⚠️與今天07:05的報告重複", "value": "• [Geoeconomic Monitor: Cutting Deals](https://research.gavekal.com/teaser/geoeconomic-monitor-cutting-deals/) — Gavekal Research (2026-12-11)\n• [Sharp Tech on Video: Apple's AI Conundrum...](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/) — Stratechery (2026-12-11)\n• [The World Is Flatter Than Ever](https://interconnected.blog/the-world-is-flatter-than-ever/) — Kevin Xu (2026-12-09)\n• [China Notes](https://kk.org/thetechnium/china-notes/) — Kevin Kelly (2026-12-07)", "inline": false},
-        {"name": "02. AI資料中心建置瓶頸與晶片管制（2個來源）⚠️與今天07:05的報告重複", "value": "• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [Sharp Tech on Video: ...Chip Controls and China Concerns](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/) — Stratechery (2026-12-11)", "inline": false},
-        {"name": "03. AI在教育與企業IT服務的實際導入（2個來源）", "value": "• [Teaching in the AI Age: My Spring 2027 Classes!](https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html) — Aswath Damodaran (2026-12-04)\n• [Access Granted: How Serval Is Transforming IT for the AI Age](https://sequoiacap.com/article/access-granted) — Sequoia Capital", "inline": false}
+        {"name": "01. 美中科技/晶片角力持續延燒，中國科技實力同步升溫（2個來源）", "value": "• [Sharp Tech on Video: Apple's AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/) — Stratechery (2026-12-11)\n• [China Notes](https://kk.org/thetechnium/china-notes/) — Kevin Kelly (2026-12-07)", "inline": false},
+        {"name": "02. AI Agent應用在消費端與企業端同步擴散（2個來源）", "value": "• [Sharp Tech on Video: ...How Will Agents Change Phones?](https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/) — Stratechery (2026-12-11)\n• [Access Granted: How Serval Is Transforming IT for the AI Age](https://sequoiacap.com/article/access-granted) — Sequoia Capital (約2026-12-11)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-13_22-05.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-14_07-05.html"}
     }
   ]
 }
