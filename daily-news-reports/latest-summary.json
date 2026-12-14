@@ -1,16 +1,13 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-14 22:05",
-      "description": "掃描40個來源，成功23個、失敗17個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-15 07:05",
+      "description": "掃描40個來源，成功12個、失敗28個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. 中國經濟與科技情勢持續受到跨來源關注（3個來源）⚠️與今天07:05報告重複", "value": "• [China Notes](https://kk.org/thetechnium/china-notes/) — Kevin Kelly (2026-12-07)\n• [長鑫衝擊記憶體產業 韓股重挫的影響 EP299](https://www.youtube.com/watch?v=oN0Ug8PJn3k) — 財訊 (約2026-10-30)\n• [中國內需崩、「傾銷海嘯」快暴雷？EP123](https://www.youtube.com/watch?v=wmuYtQYuKPI) — 今周刊 (約2026-10-07)", "inline": false},
-        {"name": "02. AI運算基礎設施建設與資料中心人力瓶頸（2個來源）", "value": "• [AI Computers](https://stratechery.com/2026/ai-computers/) — Stratechery (2026-12-14)\n• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)", "inline": false},
-        {"name": "03. AI推理能力的侷限與可信度引發討論（2個來源）", "value": "• [Why Game Theory Didn't Lead to General Intelligence](https://www.youtube.com/watch?v=tRaFbDFBl_A) — Sequoia Capital YouTube (約2026-11-24)\n• [Can We Trust an AI Proof of the Riemann Hypothesis?](https://www.youtube.com/watch?v=2xupbb_ULxg) — Computerphile (約2026-12-03)", "inline": false},
-        {"name": "04. 能源與原物料：石油價格與庫存動態引發關注（2個來源）", "value": "• [After Oil's Fall](https://research.gavekal.com/teaser/after-oils-fall/) — Gavekal Research (2026-12-14)\n• [Why the Tanks Have Not (Yet) Run Dry](https://www.gorozen.com/commentaries/2026-q2) — Goehring & Rozencwajg (2026-08-28，近4個月未更新)", "inline": false}
+        {"name": "01. AI運算基礎建設與其經濟性持續成為焦點（3個來源）", "value": "• [AI Computers](https://stratechery.com/2026/ai-computers/) — Stratechery (2026-12-14)\n• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [Tokens as Commodities](https://kk.org/thetechnium/tokens-as-commodities/) — Kevin Kelly (2026-12-14)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-14_22-05.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-15_07-05.html"}
     }
   ]
 }
