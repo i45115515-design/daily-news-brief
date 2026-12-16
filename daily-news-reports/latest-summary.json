@@ -1,15 +1,14 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-16 22:00",
-      "description": "掃描40個來源，成功20個、失敗20個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-17 07:00",
+      "description": "掃描40個來源，成功17個、失敗23個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. AI資料中心建置與算力經濟學的持續辯論（3個來源）⚠️重複07:05", "value": "• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [Tokens as Commodities](https://kk.org/thetechnium/tokens-as-commodities/) — Kevin Kelly (2026-12-14)\n• [展望2027系列六：供應鏈雜音不斷，傑文斯悖論正在鈍化？](https://en.macromicro.me/blog/Looking-Ahead-to-2027-Series-6-Supply-Chain-Noises-Continue-Is-the-Jevons-Paradox-Fading-Understanding-the-Final-Battle-for-AI-Monetization-in-2027) — MacroMicro (2026-12-10)", "inline": false},
-        {"name": "02. 中美／亞洲地緣政治格局重組（3個來源）⚠️部分重複07:05", "value": "• [Xi And Trump Keep The Peace, For Now](https://research.gavekal.com/teaser/xi-and-trump-keep-the-peace-for-now/) — Gavekal Research (2026-12-16)\n• [The World Is Flatter Than Ever](https://interconnected.blog/the-world-is-flatter-than-ever/) — Kevin Xu (2026-12-09)\n• [2025 letter](https://danwang.co/2025-letter/) — Dan Wang (2026-01-01)", "inline": false},
-        {"name": "03. 新創規模化方法論（2個來源）⚠️重複07:05", "value": "• [Making Startups Powerful](https://paulgraham.com/powerful.html) — Paul Graham (約2026-09)\n• [How to Scale, Dubai Style](https://ff.co/how-to-scale-dubai-style/) — Founders Fund (約2026-12-02)", "inline": false}
+        {"name": "01. AI運算基礎建設與下一波重大AI投資（4個來源）", "value": "• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [Partnering with Isomorphic Labs](https://www.sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem) — Sequoia Capital (約2026-12-16)\n• [Big Ideas 2027: Part 2](https://a16z.com/newsletter/big-ideas-2027-part-2/) — a16z (約2026-12-16)\n• [Skydive, The Transition Period, Claude Widgets](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/) — Stratechery (2026-12-16)", "inline": false},
+        {"name": "02. 能源／太空基礎建設大型資本部署（2個來源）", "value": "• [Marathon Capital Advises Treaty Oak Clean Energy on $430M Tax Equity Financing](https://marathoncapital.com/news-events/marathon-capital-advises-treaty-oak-clean-energy-on-430-million-tax-equity-financing) — Marathon Capital (2026-12-14)\n• [Our Partnership with Blue Origin](https://www.coatue.com/blog/perspective/our-partnership-with-blue-origin) — Coatue (2026-12-07)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-16_22-00.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-17_07-00.html"}
     }
   ]
 }
