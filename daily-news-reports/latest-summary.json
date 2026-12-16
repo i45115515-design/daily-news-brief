@@ -1,15 +1,15 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-16 07:05",
-      "description": "掃描40個來源，成功19個、失敗21個（其中15個為YouTube頻道，因環境網路政策無法連線 youtube.com）。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-16 22:00",
+      "description": "掃描40個來源，成功20個、失敗20個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. AI資料中心建置熱潮與算力商品化（3個來源）", "value": "• [AI Computers](https://stratechery.com/2026/ai-computers/) — Stratechery (2026-12-14)\n• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [Tokens as Commodities](https://kk.org/thetechnium/tokens-as-commodities/) — Kevin Kelly (2026-12-14)", "inline": false},
-        {"name": "02. 亞洲貨幣體系與地緣經濟格局重組（3個來源）", "value": "• [The New Asian Monetary System](https://research.gavekal.com/teaser/the-new-asian-monetary-system/) — Gavekal Research (2026-12-15)\n• [The World Is Flatter Than Ever](https://interconnected.blog/the-world-is-flatter-than-ever/) — Kevin Xu (2026-12-09)\n• [2025 letter](https://danwang.co/2025-letter/) — Dan Wang (2026-01-01，距今近一年但為該站目前最新文章)", "inline": false},
-        {"name": "03. 新創規模化方法論（2個來源）", "value": "• [Making Startups Powerful](https://paulgraham.com/powerful.html) — Paul Graham (約2026-09)\n• [How to Scale, Dubai Style](https://ff.co/how-to-scale-dubai-style/) — Founders Fund (約2026-12-02)", "inline": false}
+        {"name": "01. AI資料中心建置與算力經濟學的持續辯論（3個來源）⚠️重複07:05", "value": "• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [Tokens as Commodities](https://kk.org/thetechnium/tokens-as-commodities/) — Kevin Kelly (2026-12-14)\n• [展望2027系列六：供應鏈雜音不斷，傑文斯悖論正在鈍化？](https://en.macromicro.me/blog/Looking-Ahead-to-2027-Series-6-Supply-Chain-Noises-Continue-Is-the-Jevons-Paradox-Fading-Understanding-the-Final-Battle-for-AI-Monetization-in-2027) — MacroMicro (2026-12-10)", "inline": false},
+        {"name": "02. 中美／亞洲地緣政治格局重組（3個來源）⚠️部分重複07:05", "value": "• [Xi And Trump Keep The Peace, For Now](https://research.gavekal.com/teaser/xi-and-trump-keep-the-peace-for-now/) — Gavekal Research (2026-12-16)\n• [The World Is Flatter Than Ever](https://interconnected.blog/the-world-is-flatter-than-ever/) — Kevin Xu (2026-12-09)\n• [2025 letter](https://danwang.co/2025-letter/) — Dan Wang (2026-01-01)", "inline": false},
+        {"name": "03. 新創規模化方法論（2個來源）⚠️重複07:05", "value": "• [Making Startups Powerful](https://paulgraham.com/powerful.html) — Paul Graham (約2026-09)\n• [How to Scale, Dubai Style](https://ff.co/how-to-scale-dubai-style/) — Founders Fund (約2026-12-02)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-16_07-05.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-16_22-00.html"}
     }
   ]
 }
