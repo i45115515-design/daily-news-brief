@@ -1,14 +1,14 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-17 07:00",
+      "title": "每日資訊彙整 2026-12-17 22:00",
       "description": "掃描40個來源，成功17個、失敗23個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. AI運算基礎建設與下一波重大AI投資（4個來源）", "value": "• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [Partnering with Isomorphic Labs](https://www.sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem) — Sequoia Capital (約2026-12-16)\n• [Big Ideas 2027: Part 2](https://a16z.com/newsletter/big-ideas-2027-part-2/) — a16z (約2026-12-16)\n• [Skydive, The Transition Period, Claude Widgets](https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/) — Stratechery (2026-12-16)", "inline": false},
-        {"name": "02. 能源／太空基礎建設大型資本部署（2個來源）", "value": "• [Marathon Capital Advises Treaty Oak Clean Energy on $430M Tax Equity Financing](https://marathoncapital.com/news-events/marathon-capital-advises-treaty-oak-clean-energy-on-430-million-tax-equity-financing) — Marathon Capital (2026-12-14)\n• [Our Partnership with Blue Origin](https://www.coatue.com/blog/perspective/our-partnership-with-blue-origin) — Coatue (2026-12-07)", "inline": false}
+        {"name": "01. AI運算基礎建設與下一波重大AI投資（4個來源）⚠️與07:00報告重複", "value": "• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [Partnering with Isomorphic Labs](https://sequoiacap.com/article/partnering-with-isomorphic-labs-drug-discovery-is-an-ai-problem) — Sequoia Capital (約2026-12-17)\n• [Big Ideas 2027: Part 2](https://a16z.com/newsletter/big-ideas-2027-part-2/) — a16z (未標示日期)\n• [Andy Jassy對談：AI投資與代理式商務](https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/) — Stratechery (2026-12-17)", "inline": false},
+        {"name": "02. 能源／太空基礎建設大型資本部署（2個來源）⚠️與07:00報告重複", "value": "• [Marathon Capital Advises Treaty Oak Clean Energy on $430M Tax Equity Financing](https://marathoncapital.com/news-events/marathon-capital-advises-treaty-oak-clean-energy-on-430-million-tax-equity-financing) — Marathon Capital (2026-12-14)\n• [Our Partnership with Blue Origin](https://www.coatue.com/blog/perspective/our-partnership-with-blue-origin) — Coatue (2026-12-07)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-17_07-00.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-17_22-00.html"}
     }
   ]
 }
