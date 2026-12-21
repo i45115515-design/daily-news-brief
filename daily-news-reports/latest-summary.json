@@ -1,16 +1,15 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-21 07:00",
-      "description": "掃描40個來源，成功19個、失敗21個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-21 22:00",
+      "description": "掃描40個來源，成功18個、失敗22個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. AI運算力／資料中心基礎建設布局熱潮（3個來源）", "value": "• [China's West Texas: Inside Inner Mongolia's 34GW Datacenter Market](https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias) — SemiAnalysis (2026-12-20)\n• [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — SemiAnalysis (2026-12-12)\n• [AI Computers](https://stratechery.com/2026/ai-computers/) — Stratechery (2026-12-14)\n• [Big Ideas 2027: Part 1](https://a16z.com/newsletter/big-ideas-2027-part-1/) — a16z (2026-12)", "inline": false},
-        {"name": "02. 太陽能／潔淨能源基礎建設投資熱潮（2個來源）", "value": "• [Marathon Capital Advises Treaty Oak Clean Energy on $430M Tax Equity Financing](https://marathoncapital.com/news-events/marathon-capital-advises-treaty-oak-clean-energy-on-430-million-tax-equity-financing) — Marathon Capital (2026-12-14)\n• [Ingot We Trust: Musk's Moves Towards U.S. Solar Supremacy](https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards) — SemiAnalysis (2026-12-17)", "inline": false},
-        {"name": "03. 輝達（Nvidia）與AI晶片市場疑慮（2個來源）", "value": "• [No Red Flags: Jensen Is Back, But Things Have Changed](https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things) — SemiAnalysis (2026-12-04)\n• [The Cost of Human Frailty: Nvidia's Jensen Huang Test!](https://aswathdamodaran.blogspot.com/2026/11/the-cost-of-human-frailty-nvidias.html) — Aswath Damodaran (2026-11-19)", "inline": false},
-        {"name": "04. 新創規模化、募資與退場策略（2個來源）", "value": "• [4 Patterns Behind Successful Founder Exits](https://ff.co/successful-founder-exits/) — Founders Fund\n• [Making Startups Powerful](https://paulgraham.com/powerful.html) — Paul Graham", "inline": false}
+        {"name": "01. 中國AI算力與供應鏈擴張動能（2個來源）⚠️與今天07:00報告重複", "value": "• [China's West Texas: Inside Inner Mongolia's 34GW Datacenter Market](https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias) — SemiAnalysis (2026-12-20)\n• [China's AI Suppliers Can Keep Spending](https://research.gavekal.com/teaser/chinas-ai-suppliers-can-keep-spending/) — Gavekal Research (2026-12-21)", "inline": false},
+        {"name": "02. 新創規模化策略（2個來源）⚠️與今天07:00報告重複", "value": "• [How to Scale, Dubai Style](https://ff.co/how-to-scale-dubai-style/) — Founders Fund (日期未標示)\n• [Making Startups Powerful](https://paulgraham.com/powerful.html) — Paul Graham (日期未標示)", "inline": false},
+        {"name": "03. 機構投資人對AI投資價值與風險的整體評估（2個來源）", "value": "• [A Layman Thinks About AI](https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai) — Oaktree Capital / Howard Marks (2026年11月)\n• [Artificial Intelligence](https://www.bridgewater.com/research-and-insights/artificial-intelligence) — Bridgewater Associates (2026-10-14)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-21_07-00.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-21_22-00.html"}
     }
   ]
 }
