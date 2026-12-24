@@ -1,14 +1,24 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-24 07:00",
-      "description": "掃描40個來源，成功18個、失敗22個。本次逐篇核實後，未發現有2個以上獨立來源同時報導/討論同一具體新聞或議題，因此沒有「共同主題」。以下是部分個別來源重點（非共同主題）：",
+      "title": "每日資訊彙整 2026-12-24 22:00",
+      "description": "掃描40個來源，成功15個、失敗25個。本次未發現2個以上獨立來源同時報導/討論同一具體新聞或議題（與今天07:00報告判定一致）。以下是部分個別來源重點：",
       "color": 11105572,
       "fields": [
-        {"name": "個別重點精選（科技/半導體，含今日新內容）", "value": "• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23，新文章)\n• [OVERWATCHed, MATCHed, BLADEd: Second Order Questions of the New Export Control Regime](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu (2026-12-22)\n• [The 2026 Stratechery Year in Review](https://stratechery.com/2026/the-2026-stratechery-year-in-review/) — Stratechery (2026-12-21)\n• [In Praise of Inefficiency](https://kk.org/thetechnium/in-praise-of-inefficiency/) — Kevin Kelly (2026-12-22)", "inline": false},
-        {"name": "個別重點精選（機構投資人/總經）", "value": "• [It Stinks](https://research.gavekal.com/teaser/it-stinks/) — Gavekal Research (2026-12-22)\n• [Shall We Repeal the Laws of Economics – Part III](https://www.oaktreecapital.com/insights/memos) — Oaktree/Howard Marks (2026-09-22)\n• [Marathon Capital Advises Treaty Oak Clean Energy on $430 Million Tax Equity Financing](https://marathoncapital.com/news-events/marathon-capital-advises-treaty-oak-clean-energy-on-430-million-tax-equity-financing) — Marathon Capital (2026-12-14)\n• [2024 Annual Letter](https://www.berkshirehathaway.com/letters/2024ltr.pdf) — Berkshire Hathaway (2024年度，本次重新取得存取)", "inline": false}
+        {
+          "name": "科技/AI/地緣政治重點（含本次新內容）",
+          "value": "• [OpenAI's Noam Brown: Why Game Theory Didn't Lead to General Intelligence](https://sequoiacap.com/podcast/openai's-noam-brown-why-game-theory-didn't-lead-to-general-intelligence-(live-at-no-limit-finals)) — Sequoia Capital 官網 (2026-12-18，新內容)\n• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu/Interconnected (2026-12-22)\n• [Our Partnership with Blue Origin](https://www.coatue.com/blog/perspective/our-partnership-with-blue-origin) — Coatue (2026-12-07)",
+          "inline": false
+        },
+        {
+          "name": "創投/總體經濟重點",
+          "value": "• [It Stinks](https://research.gavekal.com/teaser/it-stinks/) — Gavekal Research/Charles Gave (2026-12-22)\n• [In Praise of Inefficiency](https://kk.org/thetechnium/in-praise-of-inefficiency/) — Kevin Kelly (2026-12-22)\n• [Stripe & the APIs of the Future](https://a16z.com/stripe-the-apis-of-the-future/) — a16z (2026-12-17)\n• [Marathon Capital Advises Treaty Oak Clean Energy on $430 Million Tax Equity Financing](https://marathoncapital.com/news-events/marathon-capital-advises-treaty-oak-clean-energy-on-430-million-tax-equity-financing) — Marathon Capital (2026-12-14)",
+          "inline": false
+        }
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-24_07-00.html"}
+      "footer": {
+        "text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-24_22-00.html"
+      }
     }
   ]
 }
