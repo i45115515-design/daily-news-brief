@@ -1,24 +1,13 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-24 22:00",
-      "description": "掃描40個來源，成功15個、失敗25個。本次未發現2個以上獨立來源同時報導/討論同一具體新聞或議題（與今天07:00報告判定一致）。以下是部分個別來源重點：",
+      "title": "每日資訊彙整 2026-12-25 07:00",
+      "description": "掃描40個來源，成功12個、失敗28個（YouTube類16個頻道全數無法取得資料）。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {
-          "name": "科技/AI/地緣政治重點（含本次新內容）",
-          "value": "• [OpenAI's Noam Brown: Why Game Theory Didn't Lead to General Intelligence](https://sequoiacap.com/podcast/openai's-noam-brown-why-game-theory-didn't-lead-to-general-intelligence-(live-at-no-limit-finals)) — Sequoia Capital 官網 (2026-12-18，新內容)\n• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu/Interconnected (2026-12-22)\n• [Our Partnership with Blue Origin](https://www.coatue.com/blog/perspective/our-partnership-with-blue-origin) — Coatue (2026-12-07)",
-          "inline": false
-        },
-        {
-          "name": "創投/總體經濟重點",
-          "value": "• [It Stinks](https://research.gavekal.com/teaser/it-stinks/) — Gavekal Research/Charles Gave (2026-12-22)\n• [In Praise of Inefficiency](https://kk.org/thetechnium/in-praise-of-inefficiency/) — Kevin Kelly (2026-12-22)\n• [Stripe & the APIs of the Future](https://a16z.com/stripe-the-apis-of-the-future/) — a16z (2026-12-17)\n• [Marathon Capital Advises Treaty Oak Clean Energy on $430 Million Tax Equity Financing](https://marathoncapital.com/news-events/marathon-capital-advises-treaty-oak-clean-energy-on-430-million-tax-equity-financing) — Marathon Capital (2026-12-14)",
-          "inline": false
-        }
+        {"name": "01. 美中晶片／科技出口管制緊張再度升溫（2個來源）", "value": "• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu / interconnected.blog (2026-12-22)", "inline": false}
       ],
-      "footer": {
-        "text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-24_22-00.html"
-      }
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-25_07-00.html"}
     }
   ]
 }
