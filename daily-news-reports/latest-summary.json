@@ -1,13 +1,13 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-25 07:00",
-      "description": "掃描40個來源，成功12個、失敗28個（YouTube類16個頻道全數無法取得資料）。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-25 22:00",
+      "description": "掃描40個來源，成功12個、失敗28個。本次結果與今天07:00報告幾乎相同（來源未更新）。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. 美中晶片／科技出口管制緊張再度升溫（2個來源）", "value": "• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu / interconnected.blog (2026-12-22)", "inline": false}
+        {"name": "01. 美中晶片／科技出口管制緊張再度升溫（2個來源）⚠️ 與今天07:00的報告重複", "value": "• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu (2026-12-22)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-25_07-00.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-25_22-00.html"}
     }
   ]
 }
