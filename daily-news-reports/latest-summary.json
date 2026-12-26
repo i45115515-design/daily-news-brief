@@ -1,15 +1,15 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-26 07:00",
-      "description": "掃描40個來源，成功14個、失敗26個。以下是被最多獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-26 22:00",
+      "description": "掃描40個來源，成功14個、失敗26個。以下是被最多獨立來源同時談論的主題（皆與今天07:00的報告重複，近15小時內無新進展）：",
       "color": 11105572,
       "fields": [
-        {"name": "01. 年末回顧與2027年展望趨同（3個來源）", "value": "• [The 2026 Stratechery Year in Review](https://stratechery.com/2026/the-2026-stratechery-year-in-review/) — Stratechery (2026-12-21)\n• [Merry Christmas And A Happy 2027](https://research.gavekal.com/teaser/merry-christmas-and-a-happy-2027/) — Gavekal Research (2026-12-22)\n• [Big Ideas 2027: Part 2](https://a16z.com/newsletter/big-ideas-2027-part-2/) — a16z (近期發布)", "inline": false},
-        {"name": "02. 美中科技出口管制新制度 MATCH/BLADE（2個來源）", "value": "• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu (2026-12-23)", "inline": false},
-        {"name": "03. 中國AI算力／資料中心擴建與美中關係（2個來源）", "value": "• [China's AI Suppliers Can Keep Spending](https://research.gavekal.com/teaser/chinas-ai-suppliers-can-keep-spending/) — Gavekal Research (2026-12-21)\n• [China's West Texas: Inner Mongolia's 34GW Datacenter Market](https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias) — SemiAnalysis (2026-12-20)\n• [From Slap to Dap: US-China Relations Super Bowl Ends In A Whimper](https://interconnected.blog/from-slap-to-dap-us-china-relations-super-bowl-ends/) — Kevin Xu (2026-12-22)", "inline": false}
+        {"name": "01. 美中科技出口管制新制度 MATCH/BLADE（2個來源）⚠️ 與今天07:00重複", "value": "• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu (2026-12-23)", "inline": false},
+        {"name": "02. 中國AI算力／資料中心擴建與美中關係（2個來源）⚠️ 與今天07:00重複", "value": "• [China's West Texas: Inside Inner Mongolia's 34GW Datacenter Market](https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias) — SemiAnalysis (2026-12-20)\n• [From Slap to Dap: US-China Relations Super Bowl Ends In A Whimper](https://interconnected.blog/from-slap-to-dap-us-china-relations-super-bowl-ends/) — Kevin Xu (2026-12-22)", "inline": false},
+        {"name": "03. 年末回顧與2027年展望（2個來源）⚠️ 與今天07:00重複", "value": "• [The 2026 Stratechery Year in Review](https://stratechery.com/2026/the-2026-stratechery-year-in-review/) — Stratechery (2026-12-21)\n• [Merry Christmas And A Happy 2027](https://research.gavekal.com/teaser/merry-christmas-and-a-happy-2027/) — Gavekal Research (2026-12-22)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-26_07-00.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-26_22-00.html"}
     }
   ]
 }
