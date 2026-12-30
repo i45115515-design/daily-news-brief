@@ -1,13 +1,13 @@
 {
   "embeds": [
     {
-      "title": "每日資訊彙整 2026-12-30 07:00",
-      "description": "掃描40個來源，成功14個、失敗26個。本次資料涵蓋率偏低（多個網站DNS被環境網路白名單擋下或頁面拒絕存取），僅找到1個被2個以上獨立來源同時談論的主題：",
+      "title": "每日資訊彙整 2026-12-30 22:03",
+      "description": "掃描40個來源，成功14個、失敗26個。以下是被最多獨立來源同時談論的主題：",
       "color": 11105572,
       "fields": [
-        {"name": "01. 美中半導體出口管制新制度 OVERWATCH/MATCH/BLADE（2個來源）", "value": "• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu/interconnected.blog (2026-12-22)\n（與過去兩次報告同一組文章，兩來源尚未發布新文章，非新增重複）", "inline": false}
+        {"name": "01. 美中半導體出口管制新制度 OVERWATCH/MATCH/BLADE（2個來源）⚠️ 與今天07:00的報告重複", "value": "• [Congress Is Sleepwalking Into War With China](https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war) — SemiAnalysis (2026-12-23)\n• [OVERWATCHed, MATCHed, BLADEd](https://interconnected.blog/overwatched-matched-bladed/) — Kevin Xu (2026-12-22)", "inline": false}
       ],
-      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-30_07-00.html"}
+      "footer": {"text": "完整報告：https://i45115515-design.github.io/daily-news-brief/daily-news-reports/2026-12-30_22-03.html"}
     }
   ]
 }
